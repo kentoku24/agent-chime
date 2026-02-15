@@ -12,7 +12,29 @@ Custom chimes / sound cues for agent tools (Codex, Claude Code) on desktop and C
 See: `docs/requirements.md` for the current requirements draft.
 
 ## Status
-Early draft / scaffold.
+Early draft.
+
+## Quickstart (macOS, CLI + Claude Code hooks)
+
+1) Install (dev for now):
+
+```bash
+git clone https://github.com/kentoku24/agent-chime
+cd agent-chime
+npm i
+npm link
+```
+
+2) Map an event to a local sound file:
+
+```bash
+agent-chime set --event task_done --sound ~/Music/ding.wav
+agent-chime play --event task_done --verbose
+```
+
+3) Wire Claude Code hooks:
+
+See: `docs/claude-code-hooks.md`
 
 ## License
 MIT

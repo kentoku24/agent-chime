@@ -1,0 +1,23 @@
+{
+  "name": "agent-chime",
+  "version": "0.0.1",
+  "description": "Custom chimes / sound cues for agent tools (Codex, Claude Code)",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "agent-chime": "bin/agent-chime.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "docs/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "commander": "^12.1.0"
+  }
+}
