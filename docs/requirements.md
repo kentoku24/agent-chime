@@ -16,24 +16,26 @@ Sound source: https://soundlibrary.pokemon.co.jp/musicbox
 
 ## MVP scope
 ### CLI
+See: `docs/cli.md`
+
+MVP commands:
 - `agent-chime list`
-  - lists available local cached sounds
-  - (optional) lists discoverable Pokémon Music Box entries
-- `agent-chime fetch <id|url|keyword>`
-  - downloads the chosen sound into a cache directory
-  - avoids re-downloading when already cached
-- `agent-chime set --event <event> --sound <sound-id|path>`
-  - stores event→sound mapping
+- `agent-chime fetch <id|url|query>`
+- `agent-chime set --event <event> --sound <soundRef>`
 - `agent-chime play --event <event>`
-- `agent-chime play --sound <sound-id|path>`
+- `agent-chime play --sound <soundRef>`
+- `agent-chime clear-cache`
+- `agent-chime uninstall` (prints exact removal steps)
+- `agent-chime run -- <command...>` (wrapper mode, phase 1)
 
 ### Config
-- Location: `~/.config/agent-chime/config.json` (or OS-appropriate equivalent)
-- Cache: `~/.cache/agent-chime/musicbox/`
-- Fields:
-  - event→sound mapping
-  - volume
-  - output device (optional)
+See: `docs/config.md`
+
+MVP fields:
+- event→sound mapping
+- volume
+- musicbox cache + rate-limit
+- wrapper-mode approval detection patterns
 
 ### Events
 Initial event names:
